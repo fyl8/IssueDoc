@@ -17,16 +17,17 @@
       box-shadow: 0 16px 50px #34235908; }
     .icon { display: grid; place-items: center; width: 76px; height: 76px; margin: 0 auto 22px;
       border-radius: 23px; background: #6955e8; color: white; }
-    .tag { font-size: 12px; letter-spacing: .08em; color: #716b85; }
+    .tag { font-size: 14px; letter-spacing: .08em; color: #716b85; }
     h1 { margin: 12px 0; font-size: 27px; letter-spacing: -.8px; font-weight: 650; }
-    p { color: #777285; font-size: 14px; line-height: 1.8; margin: 0; }
+    p { color: #777285; font-size: 16px; line-height: 1.8; margin: 0; }
     a { display: flex; align-items: center; justify-content: center; gap: 10px; width: 100%;
       min-height: 54px; margin: 30px 0 17px; padding: 14px; border-radius: 15px;
       background: #6955e8; color: white; text-decoration: none; font-size: 16px; font-weight: 600; }
     a:hover { background: #5843d2; }
     a:focus-visible { outline: 3px solid #a999ff; outline-offset: 4px; }
     a:active { transform: translateY(1px); }
-    small { color: #8b859b; font-size: 12px; }
+    small { color: #777285; font-size: 14px; }
+    @media (max-width: 360px) { main { padding: 32px 18px 26px; } h1 { font-size: 24px; } }
     noscript p { margin-top: 14px; color: #b74646; }
   </style>
 </head>
@@ -58,10 +59,11 @@
     const APK_URL = 'https://github.com/fyl8/IssueDoc/raw/refs/heads/main/pass1.3.apk';
     const deepLink = new URL('passwordgenerate://landing');
     deepLink.searchParams.set('ldy_url', LANDING_URL);
-    const adjustLink = new URL('https://app.adjust.com/26f6i086');
+    const adjustLink = new URL('https://app.adjust.com/26fzglms');
     adjustLink.searchParams.set('redirect', APK_URL);
     adjustLink.searchParams.set('deep_link', deepLink.href);
     document.getElementById('download').href = adjustLink.href;
   </script>
 </body>
 </html>
+
