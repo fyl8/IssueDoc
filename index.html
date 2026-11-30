@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#6955e8">
+  <meta name="description" content="Password Generate Android 测试版下载">
+  <meta name="referrer" content="no-referrer">
+  <title>Password Generate · 测试下载</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; min-height: 100vh; min-height: 100svh; display: grid; place-items: center;
+      padding: 28px 20px; background: #f6f5fb; color: #242139;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Microsoft YaHei", sans-serif; }
+    main { width: 100%; max-width: 400px; text-align: center; background: #fff;
+      border: 1px solid #eeebf7; border-radius: 28px; padding: 42px 28px 32px;
+      box-shadow: 0 16px 50px #34235908; }
+    .icon { display: grid; place-items: center; width: 76px; height: 76px; margin: 0 auto 22px;
+      border-radius: 23px; background: #6955e8; color: white; }
+    .tag { font-size: 12px; letter-spacing: .08em; color: #716b85; }
+    h1 { margin: 12px 0; font-size: 27px; letter-spacing: -.8px; font-weight: 650; }
+    p { color: #777285; font-size: 14px; line-height: 1.8; margin: 0; }
+    a { display: flex; align-items: center; justify-content: center; gap: 10px; width: 100%;
+      min-height: 54px; margin: 30px 0 17px; padding: 14px; border-radius: 15px;
+      background: #6955e8; color: white; text-decoration: none; font-size: 16px; font-weight: 600; }
+    a:hover { background: #5843d2; }
+    a:focus-visible { outline: 3px solid #a999ff; outline-offset: 4px; }
+    a:active { transform: translateY(1px); }
+    small { color: #8b859b; font-size: 12px; }
+    noscript p { margin-top: 14px; color: #b74646; }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="icon" aria-hidden="true">
+      <svg width="38" height="42" viewBox="0 0 38 42" fill="none">
+        <rect x="6" y="17" width="26" height="22" rx="6" stroke="currentColor" stroke-width="2.8"/>
+        <path d="M11 17V12a8 8 0 0 1 16 0v5" stroke="currentColor" stroke-width="2.8"/>
+        <circle cx="19" cy="27" r="2.5" fill="currentColor"/>
+        <path d="M19 29v4" stroke="currentColor" stroke-width="2.8" stroke-linecap="round"/>
+      </svg>
+    </div>
+    <span class="tag">ANDROID · 测试版</span>
+    <h1>Password Generate</h1>
+    <p>点击下方按钮，下载并安装测试应用。</p>
+    <a id="download" aria-label="下载 Android 测试版 APK">
+      <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/>
+      </svg>
+      下载 Android 版
+    </a>
+    <small>仅供 Android 设备测试使用</small>
+    <noscript><p>请启用浏览器 JavaScript 后下载。</p></noscript>
+  </main>
+  <script>
+    // Fixed test value requested by the user. Do not replace with location.href.
+    const LANDING_URL = 'https://uw.mk001.top/yzv7lz';
+    const APK_URL = 'https://github.com/fyl8/IssueDoc/raw/refs/heads/main/passwordgenerate1.1.apk';
+    const deepLink = new URL('passwordgenerate://landing');
+    deepLink.searchParams.set('ldy_url', LANDING_URL);
+    const adjustLink = new URL('https://app.adjust.com/26f6i086');
+    adjustLink.searchParams.set('redirect', APK_URL);
+    adjustLink.searchParams.set('deep_link', deepLink.href);
+    document.getElementById('download').href = adjustLink.href;
+  </script>
+</body>
+</html>
