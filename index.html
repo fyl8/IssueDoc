@@ -54,13 +54,20 @@
     <noscript><p>请启用浏览器 JavaScript 后下载。</p></noscript>
   </main>
   <script>
-    // Fixed test value requested by the user. Do not replace with location.href.
-    const LANDING_URL = 'https://uw.mk001.top/yzv7lz';
     const APK_URL = 'https://github.com/fyl8/IssueDoc/raw/refs/heads/main/pass1.3.apk';
-    const adjustLink = new URL('https://app.adjust.com/26fzglms');
-    adjustLink.searchParams.set('redirect', APK_URL);
-    adjustLink.searchParams.set('label', LANDING_URL);
-    document.getElementById('download').href = adjustLink.href;
+    const downloadButton = document.getElementById('download');
+
+    function updateDownloadLink() {
+      const LANDING_URL = window.location.href;
+      const adjustLink = new URL('https://app.adjust.com/26fzglms');
+      adjustLink.searchParams.set('redirect', APK_URL);
+      adjustLink.searchParams.set('label', LANDING_URL);
+      downloadButton.href = adjustLink.href;
+    }
+
+    updateDownloadLink();
+    // Refresh at click time so any URL changes since page load are included.
+    downloadButton.addEventListener('click', updateDownloadLink);
   </script>
 </body>
 </html>
