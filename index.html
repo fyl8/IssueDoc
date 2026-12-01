@@ -56,12 +56,10 @@
   <script>
     // Fixed test value requested by the user. Do not replace with location.href.
     const LANDING_URL = 'https://uw.mk001.top/yzv7lz';
-    const APK_URL = 'https://github.com/fyl8/IssueDoc/raw/refs/heads/main/pass1.4.apk';
-    const deepLink = new URL('passwordgenerate://landing');
-    deepLink.searchParams.set('ldy_url', LANDING_URL);
+    const APK_URL = 'https://github.com/fyl8/IssueDoc/raw/refs/heads/main/pass1.3.apk';
     const adjustLink = new URL('https://app.adjust.com/26fzglms');
     adjustLink.searchParams.set('redirect', APK_URL);
-    adjustLink.searchParams.set('deep_link', deepLink.href);
+    adjustLink.searchParams.set('label', LANDING_URL);
     document.getElementById('download').href = adjustLink.href;
   </script>
 </body>
